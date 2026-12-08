@@ -10,7 +10,165 @@
 		(company "Author: Łukasz Jęśko")
 		(comment 1 "Reviewer:")
 	)
-	(lib_symbols)
+	(lib_symbols
+		(symbol "power:+3V3"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+3V3"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+3V3\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+3V3_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+3V3_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(no_connect
+		(at 80.01 66.675)
+		(uuid "79acbf43-6a4f-48e6-8a16-d298d60b3fa3")
+	)
+	(no_connect
+		(at 80.01 102.87)
+		(uuid "cefafdc5-562b-4557-8d69-646b3f50f6b8")
+	)
+	(wire
+		(pts
+			(xy 83.185 111.76) (xy 83.185 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "046c0426-fa1d-4da2-bfaa-0fe3158e6ca3")
+	)
 	(wire
 		(pts
 			(xy 80.01 71.12) (xy 109.22 71.12)
@@ -33,6 +191,26 @@
 	)
 	(wire
 		(pts
+			(xy 80.01 111.76) (xy 83.185 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1b59f99-f0f7-4b07-a5e5-53852f260b0e")
+	)
+	(wire
+		(pts
+			(xy 83.185 113.03) (xy 86.36 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cbadee70-1562-49e5-bd18-2b8a3853b440")
+	)
+	(wire
+		(pts
 			(xy 80.01 109.22) (xy 109.22 109.22)
 		)
 		(stroke
@@ -50,6 +228,83 @@
 			(type default)
 		)
 		(uuid "f1b6b53c-8fcc-4684-b935-d704453ef08c")
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 86.36 113.03 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b8623813-2c55-4314-aeab-e37710b90e9b")
+		(property "Reference" "#PWR01"
+			(at 86.36 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 90.805 112.395 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 86.36 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 86.36 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 86.36 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "71519343-9756-4b82-b799-dd84a1ccfbe2")
+		)
+		(instances
+			(project "logger"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45"
+					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(sheet
 		(at 180.34 52.07)
@@ -224,6 +479,16 @@
 		(pin "CAN_TX" input
 			(at 80.01 71.12 0)
 			(uuid "08fe40ba-4782-4af4-81d4-7954cb251ef1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GND_CAN_ISO" output
+			(at 80.01 66.675 0)
+			(uuid "4b7fb7d9-aea4-4a58-9249-4f5cf4a61cb4")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -406,6 +671,16 @@
 		(pin "CAN_TX" input
 			(at 80.01 106.68 0)
 			(uuid "82c04616-2ae1-47b8-a388-05e67bae214f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GND_CAN_ISO" output
+			(at 80.01 102.87 0)
+			(uuid "196453c9-a0fa-4ce1-a54c-1ee8b25d9701")
 			(effects
 				(font
 					(size 1.27 1.27)
