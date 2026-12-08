@@ -734,6 +734,16 @@
 				(justify left top)
 			)
 		)
+		(pin "U_LV" output
+			(at 154.94 36.83 0)
+			(uuid "8c7e8c44-28bf-4168-9f7d-513ff3aaf127")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(instances
 			(project "logger"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45"

@@ -6911,7 +6911,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "07f52c8d-8f35-487f-b43a-6d9503c9d2eb")
-		(property "Reference" "C10"
+		(property "Reference" "C24"
 			(at 133.35 122.555 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6973,11 +6973,11 @@
 		(instances
 			(project "logger"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/5194552f-9357-4e3c-b090-7f0cb7e5d34a"
-					(reference "C10")
+					(reference "C24")
 					(unit 1)
 				)
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/f4c12b1e-021a-499c-be80-b57c2c527a5f"
-					(reference "C23")
+					(reference "C37")
 					(unit 1)
 				)
 			)
@@ -6996,7 +6996,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0a63b30e-786f-42bd-b218-1ad7f444f012")
-		(property "Reference" "#FLG01"
+		(property "Reference" "#FLG03"
 			(at 140.97 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -7056,11 +7056,11 @@
 		(instances
 			(project "logger"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/5194552f-9357-4e3c-b090-7f0cb7e5d34a"
-					(reference "#FLG01")
+					(reference "#FLG03")
 					(unit 1)
 				)
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/f4c12b1e-021a-499c-be80-b57c2c527a5f"
-					(reference "#FLG03")
+					(reference "#FLG05")
 					(unit 1)
 				)
 			)
@@ -7078,7 +7078,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0c7ca033-9389-439b-9ecf-c4e26053b9ba")
-		(property "Reference" "C11"
+		(property "Reference" "C25"
 			(at 165.1063 97.155 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7140,11 +7140,11 @@
 		(instances
 			(project "logger"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/5194552f-9357-4e3c-b090-7f0cb7e5d34a"
-					(reference "C11")
+					(reference "C25")
 					(unit 1)
 				)
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/f4c12b1e-021a-499c-be80-b57c2c527a5f"
-					(reference "C24")
+					(reference "C38")
 					(unit 1)
 				)
 			)
@@ -7247,7 +7247,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "288abe92-d046-4680-be79-578b6dc85e96")
-		(property "Reference" "U1"
+		(property "Reference" "U3"
 			(at 118.5067 174.625 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7365,11 +7365,11 @@
 		(instances
 			(project "logger"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/5194552f-9357-4e3c-b090-7f0cb7e5d34a"
-					(reference "U1")
+					(reference "U3")
 					(unit 1)
 				)
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/f4c12b1e-021a-499c-be80-b57c2c527a5f"
-					(reference "U2")
+					(reference "U4")
 					(unit 1)
 				)
 			)
@@ -7386,7 +7386,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3af1c180-6d89-46ca-8739-d1946a586a8a")
-		(property "Reference" "#PWR07"
+		(property "Reference" "#PWR017"
 			(at 151.765 175.895 0)
 			(hide yes)
 			(show_name no)
@@ -7446,11 +7446,11 @@
 		(instances
 			(project "logger"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/5194552f-9357-4e3c-b090-7f0cb7e5d34a"
-					(reference "#PWR07")
+					(reference "#PWR017")
 					(unit 1)
 				)
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/f4c12b1e-021a-499c-be80-b57c2c527a5f"
-					(reference "#PWR014")
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -7552,7 +7552,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4b4af4a0-dd67-4f44-819f-e59a423b223e")
-		(property "Reference" "C5"
+		(property "Reference" "C19"
 			(at 73.66 159.385 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7616,11 +7616,11 @@
 		(instances
 			(project "logger"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/5194552f-9357-4e3c-b090-7f0cb7e5d34a"
-					(reference "C5")
+					(reference "C19")
 					(unit 1)
 				)
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/f4c12b1e-021a-499c-be80-b57c2c527a5f"
-					(reference "C18")
+					(reference "C32")
 					(unit 1)
 				)
 			)
@@ -7637,7 +7637,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5de81087-6a0e-4725-aaa7-2b5140e9b483")
-		(property "Reference" "C6"
+		(property "Reference" "C20"
 			(at 91.44 159.385 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7701,11 +7701,11 @@
 		(instances
 			(project "logger"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/5194552f-9357-4e3c-b090-7f0cb7e5d34a"
-					(reference "C6")
+					(reference "C20")
 					(unit 1)
 				)
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/f4c12b1e-021a-499c-be80-b57c2c527a5f"
-					(reference "C19")
+					(reference "C33")
 					(unit 1)
 				)
 			)
@@ -7722,7 +7722,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "631295a4-da2c-4b86-bb2c-11e31fb7199c")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR015"
 			(at 146.05 163.195 0)
 			(hide yes)
 			(show_name no)
@@ -7782,11 +7782,11 @@
 		(instances
 			(project "logger"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/5194552f-9357-4e3c-b090-7f0cb7e5d34a"
-					(reference "#PWR05")
+					(reference "#PWR015")
 					(unit 1)
 				)
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/f4c12b1e-021a-499c-be80-b57c2c527a5f"
-					(reference "#PWR012")
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -7803,7 +7803,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "63fbe28b-938f-4b65-b836-c72794222dcf")
-		(property "Reference" "#PWR06"
+		(property "Reference" "#PWR016"
 			(at 149.86 104.775 0)
 			(hide yes)
 			(show_name no)
@@ -7862,11 +7862,11 @@
 		(instances
 			(project "logger"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/5194552f-9357-4e3c-b090-7f0cb7e5d34a"
-					(reference "#PWR06")
+					(reference "#PWR016")
 					(unit 1)
 				)
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/f4c12b1e-021a-499c-be80-b57c2c527a5f"
-					(reference "#PWR013")
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -7884,7 +7884,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "64eab59c-3fb2-40f8-9868-4c72cf7d6ecb")
-		(property "Reference" "#PWR02"
+		(property "Reference" "#PWR012"
 			(at 127 128.905 0)
 			(hide yes)
 			(show_name no)
@@ -7944,11 +7944,11 @@
 		(instances
 			(project "logger"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/5194552f-9357-4e3c-b090-7f0cb7e5d34a"
-					(reference "#PWR02")
+					(reference "#PWR012")
 					(unit 1)
 				)
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/f4c12b1e-021a-499c-be80-b57c2c527a5f"
-					(reference "#PWR09")
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -8050,7 +8050,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "66ebf717-99a0-4ad1-8eb9-9760e9f692c1")
-		(property "Reference" "C1"
+		(property "Reference" "C15"
 			(at 50.8 133.35 90)
 			(hide yes)
 			(show_name no)
@@ -8113,11 +8113,11 @@
 		(instances
 			(project "logger"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/5194552f-9357-4e3c-b090-7f0cb7e5d34a"
-					(reference "C1")
+					(reference "C15")
 					(unit 1)
 				)
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/f4c12b1e-021a-499c-be80-b57c2c527a5f"
-					(reference "C14")
+					(reference "C28")
 					(unit 1)
 				)
 			)
@@ -8134,7 +8134,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "69001827-fdf0-486d-8d01-5fc149f18317")
-		(property "Reference" "C3"
+		(property "Reference" "C17"
 			(at 59.69 172.085 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8220,11 +8220,11 @@
 		(instances
 			(project "logger"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/5194552f-9357-4e3c-b090-7f0cb7e5d34a"
-					(reference "C3")
+					(reference "C17")
 					(unit 1)
 				)
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/f4c12b1e-021a-499c-be80-b57c2c527a5f"
-					(reference "C16")
+					(reference "C30")
 					(unit 1)
 				)
 			)
@@ -8477,7 +8477,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "964f5fe8-a83c-4e31-94f5-85df9e405ce7")
-		(property "Reference" "C9"
+		(property "Reference" "C23"
 			(at 135.255 114.935 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8563,11 +8563,11 @@
 		(instances
 			(project "logger"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/5194552f-9357-4e3c-b090-7f0cb7e5d34a"
-					(reference "C9")
+					(reference "C23")
 					(unit 1)
 				)
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/f4c12b1e-021a-499c-be80-b57c2c527a5f"
-					(reference "C22")
+					(reference "C36")
 					(unit 1)
 				)
 			)
@@ -8584,7 +8584,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "987b7bb6-4454-48b9-8ccb-94c023799638")
-		(property "Reference" "R3"
+		(property "Reference" "R9"
 			(at 146.05 167.005 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8646,11 +8646,11 @@
 		(instances
 			(project "logger"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/5194552f-9357-4e3c-b090-7f0cb7e5d34a"
-					(reference "R3")
+					(reference "R9")
 					(unit 1)
 				)
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/f4c12b1e-021a-499c-be80-b57c2c527a5f"
-					(reference "R6")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -8667,7 +8667,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a0a0e3a6-ace5-4138-af57-044e6c98d05f")
-		(property "Reference" "C2"
+		(property "Reference" "C16"
 			(at 50.8 140.97 90)
 			(hide yes)
 			(show_name no)
@@ -8730,11 +8730,11 @@
 		(instances
 			(project "logger"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/5194552f-9357-4e3c-b090-7f0cb7e5d34a"
-					(reference "C2")
+					(reference "C16")
 					(unit 1)
 				)
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/f4c12b1e-021a-499c-be80-b57c2c527a5f"
-					(reference "C15")
+					(reference "C29")
 					(unit 1)
 				)
 			)
@@ -8751,7 +8751,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a8f4e9e4-fd77-4281-a69d-62ea6c988139")
-		(property "Reference" "D1"
+		(property "Reference" "D5"
 			(at 110.49 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8828,11 +8828,11 @@
 		(instances
 			(project "logger"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/5194552f-9357-4e3c-b090-7f0cb7e5d34a"
-					(reference "D1")
+					(reference "D5")
 					(unit 1)
 				)
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/f4c12b1e-021a-499c-be80-b57c2c527a5f"
-					(reference "D2")
+					(reference "D6")
 					(unit 1)
 				)
 			)
@@ -8849,7 +8849,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a92f6867-876a-41c4-9593-6871e9b4a9a5")
-		(property "Reference" "R2"
+		(property "Reference" "R8"
 			(at 96.52 165.735 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8911,11 +8911,11 @@
 		(instances
 			(project "logger"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/5194552f-9357-4e3c-b090-7f0cb7e5d34a"
-					(reference "R2")
+					(reference "R8")
 					(unit 1)
 				)
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/f4c12b1e-021a-499c-be80-b57c2c527a5f"
-					(reference "R5")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -8932,7 +8932,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ae72fe1a-2fb2-40da-83ed-96c78ebb9395")
-		(property "Reference" "C12"
+		(property "Reference" "C26"
 			(at 166.37 107.95 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9018,11 +9018,11 @@
 		(instances
 			(project "logger"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/5194552f-9357-4e3c-b090-7f0cb7e5d34a"
-					(reference "C12")
+					(reference "C26")
 					(unit 1)
 				)
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/f4c12b1e-021a-499c-be80-b57c2c527a5f"
-					(reference "C25")
+					(reference "C39")
 					(unit 1)
 				)
 			)
@@ -9039,7 +9039,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b7aa1a32-7243-4602-a3f6-a5bfdaf376b1")
-		(property "Reference" "C13"
+		(property "Reference" "C27"
 			(at 165.1 122.555 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9101,11 +9101,11 @@
 		(instances
 			(project "logger"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/5194552f-9357-4e3c-b090-7f0cb7e5d34a"
-					(reference "C13")
+					(reference "C27")
 					(unit 1)
 				)
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/f4c12b1e-021a-499c-be80-b57c2c527a5f"
-					(reference "C26")
+					(reference "C40")
 					(unit 1)
 				)
 			)
@@ -9124,7 +9124,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bb0b3830-a5a7-4390-a896-d8b0408c1242")
-		(property "Reference" "#FLG02"
+		(property "Reference" "#FLG04"
 			(at 156.21 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -9184,11 +9184,11 @@
 		(instances
 			(project "logger"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/5194552f-9357-4e3c-b090-7f0cb7e5d34a"
-					(reference "#FLG02")
+					(reference "#FLG04")
 					(unit 1)
 				)
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/f4c12b1e-021a-499c-be80-b57c2c527a5f"
-					(reference "#FLG04")
+					(reference "#FLG06")
 					(unit 1)
 				)
 			)
@@ -9205,7 +9205,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bc6f128d-3057-4d5a-ad81-3bd877e8bcdb")
-		(property "Reference" "R1"
+		(property "Reference" "R7"
 			(at 67.945 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9267,11 +9267,11 @@
 		(instances
 			(project "logger"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/5194552f-9357-4e3c-b090-7f0cb7e5d34a"
-					(reference "R1")
+					(reference "R7")
 					(unit 1)
 				)
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/f4c12b1e-021a-499c-be80-b57c2c527a5f"
-					(reference "R4")
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -9288,7 +9288,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c1574b1d-38d8-4772-a22b-70dfcca8e736")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR014"
 			(at 146.05 104.775 0)
 			(hide yes)
 			(show_name no)
@@ -9348,11 +9348,11 @@
 		(instances
 			(project "logger"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/5194552f-9357-4e3c-b090-7f0cb7e5d34a"
-					(reference "#PWR04")
+					(reference "#PWR014")
 					(unit 1)
 				)
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/f4c12b1e-021a-499c-be80-b57c2c527a5f"
-					(reference "#PWR011")
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -9453,7 +9453,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d73d142c-b032-4828-947c-de558e7426bc")
-		(property "Reference" "C4"
+		(property "Reference" "C18"
 			(at 77.47 172.085 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9515,11 +9515,11 @@
 		(instances
 			(project "logger"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/5194552f-9357-4e3c-b090-7f0cb7e5d34a"
-					(reference "C4")
+					(reference "C18")
 					(unit 1)
 				)
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/f4c12b1e-021a-499c-be80-b57c2c527a5f"
-					(reference "C17")
+					(reference "C31")
 					(unit 1)
 				)
 			)
@@ -9536,7 +9536,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e4262c4a-acc2-40f3-b278-c2a93ed435ae")
-		(property "Reference" "C7"
+		(property "Reference" "C21"
 			(at 100.33 159.385 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9622,11 +9622,11 @@
 		(instances
 			(project "logger"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/5194552f-9357-4e3c-b090-7f0cb7e5d34a"
-					(reference "C7")
+					(reference "C21")
 					(unit 1)
 				)
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/f4c12b1e-021a-499c-be80-b57c2c527a5f"
-					(reference "C20")
+					(reference "C34")
 					(unit 1)
 				)
 			)
@@ -9644,7 +9644,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e44cee11-bab8-4e26-a97f-f867d6bf8157")
-		(property "Reference" "C8"
+		(property "Reference" "C22"
 			(at 133.3563 97.155 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9706,11 +9706,11 @@
 		(instances
 			(project "logger"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/5194552f-9357-4e3c-b090-7f0cb7e5d34a"
-					(reference "C8")
+					(reference "C22")
 					(unit 1)
 				)
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/f4c12b1e-021a-499c-be80-b57c2c527a5f"
-					(reference "C21")
+					(reference "C35")
 					(unit 1)
 				)
 			)
@@ -9728,7 +9728,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fb482b70-4858-428e-9099-62f84eb34677")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR018"
 			(at 171.45 128.905 0)
 			(hide yes)
 			(show_name no)
@@ -9788,11 +9788,11 @@
 		(instances
 			(project "logger"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/5194552f-9357-4e3c-b090-7f0cb7e5d34a"
-					(reference "#PWR08")
+					(reference "#PWR018")
 					(unit 1)
 				)
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/f4c12b1e-021a-499c-be80-b57c2c527a5f"
-					(reference "#PWR015")
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -9810,7 +9810,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fd7a135c-c42e-4fce-90b6-d06a740968df")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR013"
 			(at 128.27 183.515 0)
 			(hide yes)
 			(show_name no)
@@ -9870,11 +9870,11 @@
 		(instances
 			(project "logger"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/5194552f-9357-4e3c-b090-7f0cb7e5d34a"
-					(reference "#PWR03")
+					(reference "#PWR013")
 					(unit 1)
 				)
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/f4c12b1e-021a-499c-be80-b57c2c527a5f"
-					(reference "#PWR010")
+					(reference "#PWR020")
 					(unit 1)
 				)
 			)
