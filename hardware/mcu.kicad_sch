@@ -3450,7 +3450,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "STM32H563RITx"
+		(property "Value" "STM32H573RIT6"
 			(at 141.8433 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
