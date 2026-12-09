@@ -1,13 +1,9 @@
-# Project Template
+# PUTM CAN Logger
 
-A default project template.
+Data logger for the PUT Motorsport car (Malta). It records every frame from both CAN buses (CAN_M and CAN_PT) with timestamps to a microSD card in BLF format. The logger only listens, it never transmits on the bus.
 
-## Code Formatting
+## Status
 
-If you want to format the code automatically, you can set up a pre-commit hook with the following command:
+Hardware v1.0 in progress (KiCad 10), work on branch `dev-hard-v1.0.0.0`.
 
-```bash
-./tools/install-hooks.sh
-```
-
-Make sure to install `clang-format` and `dos2unix` before running the command.
+More details (in Polish): [documentation/research-summary.md](documentation/research-summary.md)
