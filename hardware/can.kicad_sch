@@ -4,6 +4,13 @@
 	(generator_version "10.0")
 	(uuid "bb497fcb-2624-4487-8677-d3b90d197372")
 	(paper "A4")
+	(title_block
+		(title "PUTM CAN Logger")
+		(date "2026-12-13")
+		(rev "${REVISION}")
+		(company "Author: Łukasz Jęśko")
+		(comment 1 "Reviewer:")
+	)
 	(lib_symbols
 		(symbol "Device:C_Small"
 			(pin_numbers
@@ -7480,7 +7487,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "2K@100MHz"
+		(property "Value" "2k@100MHz"
 			(at 152.4 109.855 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7978,7 +7985,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "2K@100MHz"
+		(property "Value" "2k@100MHz"
 			(at 133.35 108.585 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8253,7 +8260,7 @@
 				)
 			)
 		)
-		(property "Value" "Common mode choke"
+		(property "Value" "DR331-513AE"
 			(at 89.535 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8407,7 +8414,7 @@
 		(fields_autoplaced yes)
 		(uuid "7e063fc7-92e9-4f92-afd2-0056d979b21c")
 		(property "Reference" "FB1"
-			(at 88.8619 151.765 90)
+			(at 88.8619 151.13 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8416,15 +8423,14 @@
 				)
 			)
 		)
-		(property "Value" "2K@100MHz"
-			(at 88.8619 154.305 90)
+		(property "Value" "2k@100MHz"
+			(at 88.8619 153.67 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
 		(property "Footprint" "Inductor_SMD:L_0805_2012Metric_Pad1.05x1.20mm_HandSolder"
@@ -8872,7 +8878,7 @@
 				)
 			)
 		)
-		(property "Value" "100K"
+		(property "Value" "100k"
 			(at 101.6 165.735 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9392,7 +9398,7 @@
 				)
 			)
 		)
-		(property "Value" "2K@100MHz"
+		(property "Value" "2k@100MHz"
 			(at 82.55 167.005 90)
 			(show_name no)
 			(do_not_autoplace no)

@@ -6,6 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "PUTM CAN Logger")
+		(date "2026-12-13")
 		(rev "${REVISION}")
 		(company "Author: Łukasz Jęśko")
 		(comment 1 "Reviewer:")

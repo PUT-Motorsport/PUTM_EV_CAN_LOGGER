@@ -4,5 +4,12 @@
 	(generator_version "10.0")
 	(uuid "4c9fa880-f138-4441-9bd3-db178b41a012")
 	(paper "A4")
+	(title_block
+		(title "PUTM CAN Logger")
+		(date "2026-12-13")
+		(rev "${REVISION}")
+		(company "Author: Łukasz Jęśko")
+		(comment 1 "Reviewer:")
+	)
 	(lib_symbols)
 )
