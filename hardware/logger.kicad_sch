@@ -354,52 +354,6 @@
 		)
 	)
 	(sheet
-		(at 180.34 97.79)
-		(size 52.07 36.83)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "4c7f6f37-9684-4332-946a-16ef9701e81c")
-		(property "Sheetname" "RTC"
-			(at 180.34 97.0784 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "rtc.kicad_sch"
-			(at 180.34 135.2046 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "logger"
-				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45"
-					(page "7")
-				)
-			)
-		)
-	)
-	(sheet
 		(at 34.29 60.96)
 		(size 45.72 25.4)
 		(exclude_from_sim no)
