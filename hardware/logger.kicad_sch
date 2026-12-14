@@ -308,7 +308,7 @@
 		)
 	)
 	(sheet
-		(at 180.34 52.07)
+		(at 171.45 73.66)
 		(size 52.07 36.83)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -324,7 +324,7 @@
 		)
 		(uuid "02fbf418-ea38-4707-a301-0759754f8d3f")
 		(property "Sheetname" "microSD"
-			(at 180.34 51.3584 0)
+			(at 171.45 72.9484 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -335,7 +335,7 @@
 			)
 		)
 		(property "Sheetfile" "microsd.kicad_sch"
-			(at 180.34 89.4846 0)
+			(at 171.45 111.0746 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
