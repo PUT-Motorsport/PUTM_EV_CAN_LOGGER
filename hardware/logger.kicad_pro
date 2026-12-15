@@ -636,7 +636,16 @@
       "sort_asc": true,
       "sort_field": "Reference"
     },
-    "bus_aliases": {},
+    "bus_aliases": {
+      "SDMMC": [
+        "SDMMC1_D0",
+        "SDMMC1_D1",
+        "SDMMC1_D2",
+        "SDMMC1_D3",
+        "SDMMC1_CK",
+        "SDMMC1_CMD"
+      ]
+    },
     "connection_grid_size": 50.0,
     "drawing": {
       "dashed_lines_dash_length_ratio": 12.0,
@@ -691,7 +700,7 @@
         "uuid": "b652b05a-4e3d-4ad1-b032-18886abe7d45"
       }
     ],
-    "used_designators": "R22-27,J2,#PWR50-51,#PWR53-54,C56-57",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
