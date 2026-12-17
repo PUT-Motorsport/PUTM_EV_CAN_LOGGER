@@ -1477,12 +1477,6 @@
 		(uuid "45702f97-255e-4274-9902-5363ed2cd641")
 	)
 	(junction
-		(at 144.78 67.31)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5db57ad9-9b54-47db-8b99-82774cb9f85a")
-	)
-	(junction
 		(at 93.98 167.64)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1493,6 +1487,18 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7038ed19-7cd9-48c7-8007-3eabddbb1d25")
+	)
+	(junction
+		(at 144.78 69.85)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7fbe9d49-b223-4fee-9496-b8325313a027")
+	)
+	(junction
+		(at 144.78 67.31)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "829e16a4-e281-468f-97f4-7f6f66b7315a")
 	)
 	(junction
 		(at 154.94 49.53)
@@ -1511,12 +1517,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b118def4-ac32-4f8b-9bd6-87d7ab74b774")
-	)
-	(junction
-		(at 144.78 68.58)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b6dbbb9b-0ac1-4445-9b75-f18b3fd8a9e8")
 	)
 	(junction
 		(at 160.02 67.31)
@@ -1703,16 +1703,6 @@
 			(type default)
 		)
 		(uuid "38eab25f-1642-4dad-8019-ce1dc882fe6a")
-	)
-	(wire
-		(pts
-			(xy 144.78 68.58) (xy 144.78 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3a1d8c4f-fcaf-47db-a22c-bf5dc707bb50")
 	)
 	(wire
 		(pts
@@ -1994,6 +1984,16 @@
 		)
 		(uuid "9be5e9df-696d-4a73-ba0f-1083150e1565")
 	)
+	(wire
+		(pts
+			(xy 144.78 69.85) (xy 144.78 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a0b7b98f-7052-461e-94a9-21bf1050edce")
+	)
 	(bus
 		(pts
 			(xy 160.02 106.68) (xy 160.02 102.87)
@@ -2116,7 +2116,7 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 69.85) (xy 144.78 68.58)
+			(xy 144.78 71.12) (xy 144.78 69.85)
 		)
 		(stroke
 			(width 0)
@@ -2795,85 +2795,6 @@
 			(project "logger"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/02fbf418-ea38-4707-a301-0759754f8d3f"
 					(reference "J2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 144.78 68.58 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "316cd071-94a6-461f-b996-99ad8d5bfc9f")
-		(property "Reference" "#FLG012"
-			(at 142.875 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 140.97 68.5799 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 144.78 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 144.78 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 144.78 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a1a29aa3-4798-473f-8312-24d0a523d35b")
-		)
-		(instances
-			(project "logger"
-				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/02fbf418-ea38-4707-a301-0759754f8d3f"
-					(reference "#FLG012")
 					(unit 1)
 				)
 			)
@@ -3750,7 +3671,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 144.78 69.85 0)
+		(at 144.78 71.12 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3760,7 +3681,7 @@
 		(dnp no)
 		(uuid "ab9e3909-1d2d-42bc-a6f4-1807f712f77f")
 		(property "Reference" "#PWR050"
-			(at 144.78 76.2 0)
+			(at 144.78 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3771,7 +3692,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 148.59 72.39 0)
+			(at 148.59 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3781,7 +3702,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 144.78 69.85 0)
+			(at 144.78 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3792,7 +3713,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 144.78 69.85 0)
+			(at 144.78 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3803,7 +3724,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 144.78 69.85 0)
+			(at 144.78 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4085,6 +4006,85 @@
 			(project "logger"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/02fbf418-ea38-4707-a301-0759754f8d3f"
 					(reference "C58")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 144.78 69.85 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c996a3bf-2387-4068-beac-5659043dec05")
+		(property "Reference" "#FLG012"
+			(at 142.875 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 140.97 69.8499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 144.78 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 144.78 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 144.78 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "53a5a3fe-568d-4e89-ab84-3654958126f2")
+		)
+		(instances
+			(project "logger"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/02fbf418-ea38-4707-a301-0759754f8d3f"
+					(reference "#FLG012")
 					(unit 1)
 				)
 			)
