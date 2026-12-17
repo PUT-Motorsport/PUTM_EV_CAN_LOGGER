@@ -700,7 +700,7 @@
         "uuid": "b652b05a-4e3d-4ad1-b032-18886abe7d45"
       }
     ],
-    "used_designators": "",
+    "used_designators": "#PWR54-55,R28-29,#FLG8,C58,Q2",
     "variants": []
   },
   "sheets": [
