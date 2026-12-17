@@ -285,7 +285,12 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [],
+    "erc_exclusions": [
+      [
+        "pin_to_pin|1447800|1295400|c30f7fb5-2683-48d7-a26e-e601bb1e0343|6f3a8642-61fb-498d-9f03-8cbfb17acc9c|/b652b05a-4e3d-4ad1-b032-18886abe7d45/67f20bd4-df13-42d9-84c0-791d1c525625|/b652b05a-4e3d-4ad1-b032-18886abe7d45/67f20bd4-df13-42d9-84c0-791d1c525625|/b652b05a-4e3d-4ad1-b032-18886abe7d45/67f20bd4-df13-42d9-84c0-791d1c525625",
+        ""
+      ]
+    ],
     "meta": {
       "version": 0
     },
@@ -700,7 +705,7 @@
         "uuid": "b652b05a-4e3d-4ad1-b032-18886abe7d45"
       }
     ],
-    "used_designators": "#PWR54-55,R28-29,#FLG8-9,C58,Q2",
+    "used_designators": "#PWR6,#PWR54-55,R28-29,#FLG8-12,C58,Q2",
     "variants": []
   },
   "sheets": [
