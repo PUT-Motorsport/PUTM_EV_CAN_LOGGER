@@ -5644,17 +5644,6 @@
 				)
 			)
 		)
-		(property "model " ""
-			(at 100.33 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Done?" "y"
 			(at 100.33 63.5 0)
 			(hide yes)
@@ -5947,17 +5936,6 @@
 				)
 			)
 		)
-		(property "model " ""
-			(at 64.77 54.61 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Done?" "y"
 			(at 64.77 54.61 90)
 			(hide yes)
@@ -6191,17 +6169,6 @@
 				)
 			)
 		)
-		(property "model " ""
-			(at 243.84 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Done?" "y"
 			(at 243.84 57.15 0)
 			(hide yes)
@@ -6328,17 +6295,6 @@
 			)
 		)
 		(property "Url" ""
-			(at 52.07 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "model " ""
 			(at 52.07 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -6657,17 +6613,6 @@
 				)
 			)
 		)
-		(property "model " ""
-			(at 154.94 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Done?" "y"
 			(at 154.94 57.15 0)
 			(hide yes)
@@ -6922,17 +6867,6 @@
 				)
 			)
 		)
-		(property "model " ""
-			(at 90.17 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Done?" "y"
 			(at 90.17 63.5 0)
 			(hide yes)
@@ -7075,17 +7009,6 @@
 			)
 		)
 		(property "Url" ""
-			(at 154.94 52.07 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "model " ""
 			(at 154.94 52.07 90)
 			(hide yes)
 			(show_name no)
@@ -7269,17 +7192,6 @@
 				)
 			)
 		)
-		(property "model " ""
-			(at 243.84 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Done?" "y"
 			(at 243.84 44.45 0)
 			(hide yes)
@@ -7424,17 +7336,6 @@
 			)
 		)
 		(property "Url" ""
-			(at 41.91 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "model " ""
 			(at 41.91 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -7748,17 +7649,6 @@
 				)
 			)
 		)
-		(property "model " ""
-			(at 45.72 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Done?" "y"
 			(at 45.72 161.29 0)
 			(hide yes)
@@ -7861,17 +7751,6 @@
 			)
 		)
 		(property "Url" ""
-			(at 107.95 133.35 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "model " ""
 			(at 107.95 133.35 90)
 			(hide yes)
 			(show_name no)
@@ -8026,17 +7905,6 @@
 			)
 		)
 		(property "Url" ""
-			(at 34.29 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "model " ""
 			(at 34.29 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -8318,17 +8186,6 @@
 				)
 			)
 		)
-		(property "model " ""
-			(at 72.39 57.15 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Done?" "y"
 			(at 72.39 57.15 90)
 			(hide yes)
@@ -8495,17 +8352,6 @@
 			)
 		)
 		(property "Url" ""
-			(at 107.95 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "model " ""
 			(at 107.95 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -8770,17 +8616,6 @@
 				)
 			)
 		)
-		(property "model " ""
-			(at 120.65 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Done?" "y"
 			(at 120.65 63.5 0)
 			(hide yes)
@@ -8894,17 +8729,6 @@
 			)
 		)
 		(property "Url" ""
-			(at 172.72 52.07 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "model " ""
 			(at 172.72 52.07 90)
 			(hide yes)
 			(show_name no)
@@ -9082,17 +8906,6 @@
 			)
 		)
 		(property "Url" ""
-			(at 41.91 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "model " ""
 			(at 41.91 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -9339,17 +9152,6 @@
 				)
 			)
 		)
-		(property "model " ""
-			(at 107.95 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Done?" "y"
 			(at 107.95 118.11 0)
 			(hide yes)
@@ -9513,17 +9315,6 @@
 			)
 		)
 		(property "Url" ""
-			(at 110.49 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "model " ""
 			(at 110.49 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -10155,17 +9946,6 @@
 				)
 			)
 		)
-		(property "model " ""
-			(at 215.9 49.53 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Done?" "y"
 			(at 215.9 49.53 90)
 			(hide yes)
@@ -10282,17 +10062,6 @@
 			)
 		)
 		(property "Url" ""
-			(at 41.91 63.5 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "model " ""
 			(at 41.91 63.5 90)
 			(hide yes)
 			(show_name no)
@@ -10511,17 +10280,6 @@
 				)
 			)
 		)
-		(property "model " ""
-			(at 215.9 52.07 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Done?" ""
 			(at 215.9 52.07 90)
 			(hide yes)
@@ -10647,7 +10405,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "71-CRCW0603100KFKEAH "
+		(property "Mouser Part Number" ""
 			(at 62.23 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -10720,17 +10478,6 @@
 			)
 		)
 		(property "Url" ""
-			(at 62.23 161.29 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "model " ""
 			(at 62.23 161.29 90)
 			(hide yes)
 			(show_name no)
@@ -11126,17 +10873,6 @@
 				)
 			)
 		)
-		(property "model " ""
-			(at 233.68 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Done?" "y"
 			(at 233.68 57.15 0)
 			(hide yes)
@@ -11368,17 +11104,6 @@
 				)
 			)
 		)
-		(property "model " ""
-			(at 254 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Done?" "y"
 			(at 254 49.53 0)
 			(hide yes)
@@ -11527,17 +11252,6 @@
 				)
 			)
 		)
-		(property "model " ""
-			(at 69.85 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Done?" "y"
 			(at 69.85 161.29 0)
 			(hide yes)
@@ -11651,17 +11365,6 @@
 			)
 		)
 		(property "Url" ""
-			(at 64.77 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "model " ""
 			(at 64.77 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -11798,17 +11501,6 @@
 			)
 		)
 		(property "Url" ""
-			(at 97.79 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "model " ""
 			(at 97.79 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -11995,17 +11687,6 @@
 				)
 			)
 		)
-		(property "model " ""
-			(at 87.63 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Done?" "y"
 			(at 87.63 125.73 0)
 			(hide yes)
@@ -12121,17 +11802,6 @@
 			)
 		)
 		(property "Url" ""
-			(at 187.96 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "model " ""
 			(at 187.96 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -12541,17 +12211,6 @@
 				)
 			)
 		)
-		(property "model " ""
-			(at 209.55 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Done?" "y"
 			(at 209.55 57.15 0)
 			(hide yes)
@@ -12795,17 +12454,6 @@
 			)
 		)
 		(property "Url" ""
-			(at 62.23 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "model " ""
 			(at 62.23 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -13102,17 +12750,6 @@
 				)
 			)
 		)
-		(property "model " ""
-			(at 168.91 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Done?" ""
 			(at 168.91 115.57 0)
 			(hide yes)
@@ -13279,17 +12916,6 @@
 			)
 		)
 		(property "Url" ""
-			(at 87.63 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "model " ""
 			(at 87.63 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -13476,17 +13102,6 @@
 				)
 			)
 		)
-		(property "model " ""
-			(at 176.53 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Done?" "y"
 			(at 176.53 115.57 0)
 			(hide yes)
@@ -13653,17 +13268,6 @@
 			)
 		)
 		(property "Url" ""
-			(at 254 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "model " ""
 			(at 254 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -13882,17 +13486,6 @@
 				)
 			)
 		)
-		(property "model " ""
-			(at 166.37 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Done?" "y"
 			(at 166.37 57.15 0)
 			(hide yes)
@@ -14091,17 +13684,6 @@
 			)
 		)
 		(property "Url" ""
-			(at 168.91 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "model " ""
 			(at 168.91 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -14364,17 +13946,6 @@
 				)
 			)
 		)
-		(property "model " ""
-			(at 204.47 46.99 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Done?" "y"
 			(at 204.47 46.99 90)
 			(hide yes)
@@ -14481,17 +14052,6 @@
 			)
 		)
 		(property "Url" ""
-			(at 254 64.77 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "model " ""
 			(at 254 64.77 90)
 			(hide yes)
 			(show_name no)
@@ -14722,17 +14282,6 @@
 			)
 		)
 		(property "Url" ""
-			(at 223.52 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "model " ""
 			(at 223.52 57.15 0)
 			(hide yes)
 			(show_name no)
