@@ -2439,7 +2439,7 @@
 	)
 	(text "https://www.ti.com/lit/an/slla271/slla271.pdf"
 		(exclude_from_sim no)
-		(at 55.88 31.75 0)
+		(at 44.45 22.86 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2759,16 +2759,6 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 142.24) (xy 114.3 142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "17ddece8-219d-470a-b0c1-7eac3d47ad4d")
-	)
-	(wire
-		(pts
 			(xy 161.29 60.96) (xy 161.29 71.12)
 		)
 		(stroke
@@ -3056,16 +3046,6 @@
 			(type default)
 		)
 		(uuid "54313fdd-e52c-42fb-92bb-1669b80f234f")
-	)
-	(wire
-		(pts
-			(xy 114.3 133.35) (xy 114.3 142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "55202281-09fe-4019-9b5c-3a44103f2833")
 	)
 	(wire
 		(pts
@@ -3618,7 +3598,7 @@
 		(uuid "ec51540c-7a15-49e1-ae9f-dfa2bfb00efb")
 	)
 	(image
-		(at 55.245 45.72)
+		(at 43.815 36.83)
 		(scale 0.149815)
 		(uuid "fa8cd24b-a8b6-4a78-84f8-bd9db83aa60b")
 		(data "iVBORw0KGgoAAAANSUhEUgAABFUAAAHYCAIAAAADF0A9AAAAA3NCSVQICAjb4U/gAAAACXBIWXMA"
@@ -6884,17 +6864,6 @@
 		)
 		(uuid "e5348640-d51a-4b0f-a99d-272e1b9b57ab")
 	)
-	(hierarchical_label "GND_CAN_ISO"
-		(shape output)
-		(at 106.68 142.24 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "2172bdee-cbb2-4bb6-96c3-3a34fc90c2fd")
-	)
 	(hierarchical_label "CAN_S"
 		(shape input)
 		(at 184.15 121.92 0)
@@ -8919,7 +8888,7 @@
 				)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "10k"
 			(at 135.89 123.19 90)
 			(show_name no)
 			(do_not_autoplace no)

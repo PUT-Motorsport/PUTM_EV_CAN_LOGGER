@@ -12,7 +12,7 @@
 		(comment 1 "Reviewer:")
 	)
 	(lib_symbols
-		(symbol "Connector_Generic:Conn_01x08"
+		(symbol "Connector_Generic:Conn_01x01"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -23,7 +23,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "J"
-				(at 0 10.16 0)
+				(at 0 2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -32,8 +32,8 @@
 					)
 				)
 			)
-			(property "Value" "Conn_01x08"
-				(at 0 -12.7 0)
+			(property "Value" "Conn_01x01"
+				(at 0 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -64,7 +64,7 @@
 					)
 				)
 			)
-			(property "Description" "Generic connector, single row, 01x08, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -97,49 +97,16 @@
 					)
 				)
 			)
-			(symbol "Conn_01x08_1_1"
+			(symbol "Conn_01x01_1_1"
 				(rectangle
-					(start -1.27 8.89)
-					(end 1.27 -11.43)
+					(start -1.27 1.27)
+					(end 1.27 -1.27)
 					(stroke
 						(width 0.254)
 						(type default)
 					)
 					(fill
 						(type background)
-					)
-				)
-				(rectangle
-					(start -1.27 7.747)
-					(end 0 7.493)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 5.207)
-					(end 0 4.953)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 2.667)
-					(end 0 2.413)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
 					)
 				)
 				(rectangle
@@ -153,52 +120,8 @@
 						(type none)
 					)
 				)
-				(rectangle
-					(start -1.27 -2.413)
-					(end 0 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -4.953)
-					(end 0 -5.207)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -7.493)
-					(end 0 -7.747)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -10.033)
-					(end 0 -10.287)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
 				(pin passive line
-					(at -5.08 7.62 0)
+					(at -5.08 0 0)
 					(length 3.81)
 					(name "Pin_1"
 						(effects
@@ -208,132 +131,6 @@
 						)
 					)
 					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 5.08 0)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 2.54 0)
-					(length 3.81)
-					(name "Pin_3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "Pin_4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 3.81)
-					(name "Pin_5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -5.08 0)
-					(length 3.81)
-					(name "Pin_6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -7.62 0)
-					(length 3.81)
-					(name "Pin_7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -10.16 0)
-					(length 3.81)
-					(name "Pin_8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -782,16 +579,6 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 76.2) (xy 53.34 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0df2d5d2-9eb9-491b-b0b3-3ba3f93a69d9")
-	)
-	(wire
-		(pts
 			(xy 175.26 92.71) (xy 190.5 92.71)
 		)
 		(stroke
@@ -799,6 +586,16 @@
 			(type default)
 		)
 		(uuid "131c52cb-dd1b-4d9b-a948-5dbb0617b94e")
+	)
+	(wire
+		(pts
+			(xy 81.28 156.21) (xy 85.09 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1748e49b-495c-4b98-92f0-b024fa282cc6")
 	)
 	(bus
 		(pts
@@ -812,16 +609,6 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 161.29) (xy 77.47 161.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1cc584ed-e574-4dda-b4c1-c4577f8a69c8")
-	)
-	(wire
-		(pts
 			(xy 99.06 74.93) (xy 128.27 74.93)
 		)
 		(stroke
@@ -829,6 +616,16 @@
 			(type default)
 		)
 		(uuid "1f13c1a3-6f8d-43c5-90de-b4c6a5bacf01")
+	)
+	(wire
+		(pts
+			(xy 81.28 158.75) (xy 73.66 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "226b8731-ac62-4a2c-9fb4-c83ac23cb50a")
 	)
 	(wire
 		(pts
@@ -852,6 +649,26 @@
 	)
 	(wire
 		(pts
+			(xy 80.01 154.94) (xy 80.01 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "393af042-08c4-4f76-9b7b-32f875760e3d")
+	)
+	(wire
+		(pts
+			(xy 73.66 163.83) (xy 83.82 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ddd41de-6e27-4a9f-bd7f-c3817feb72ad")
+	)
+	(wire
+		(pts
 			(xy 36.83 73.66) (xy 53.34 73.66)
 		)
 		(stroke
@@ -859,26 +676,6 @@
 			(type default)
 		)
 		(uuid "41a5a058-910f-4abb-af40-e812e1b8d495")
-	)
-	(wire
-		(pts
-			(xy 60.96 158.75) (xy 77.47 158.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "52cc9db6-713d-4ce1-902b-e14b5af8ed47")
-	)
-	(wire
-		(pts
-			(xy 77.47 149.86) (xy 77.47 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5a0a3a73-b5a5-434b-a501-20a4edfea8e2")
 	)
 	(wire
 		(pts
@@ -892,23 +689,23 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 151.13) (xy 76.2 151.13)
+			(xy 73.66 168.91) (xy 83.82 168.91)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6159d161-60d1-4e5e-b0b1-56aec2c0eb8a")
+		(uuid "6ae7adc4-0ce8-4ef4-b23f-188b022623ba")
 	)
 	(wire
 		(pts
-			(xy 76.2 156.21) (xy 76.2 151.13)
+			(xy 73.66 161.29) (xy 83.82 161.29)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "615c9d71-88f9-4f30-bdc5-7944231fd61c")
+		(uuid "70ea6d7a-e022-4900-8f70-9f1f8298942a")
 	)
 	(wire
 		(pts
@@ -922,43 +719,13 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 171.45) (xy 77.47 171.45)
+			(xy 73.66 156.21) (xy 80.01 156.21)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7dbc4e7e-d9cc-41d5-aada-341f0004c0a5")
-	)
-	(wire
-		(pts
-			(xy 34.29 111.76) (xy 53.34 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "829a796b-0dc9-4da3-a1a8-c4293107b45a")
-	)
-	(wire
-		(pts
-			(xy 77.47 156.21) (xy 76.2 156.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "86f264f5-20ea-492f-9962-4a730aa46e5f")
-	)
-	(wire
-		(pts
-			(xy 60.96 166.37) (xy 77.47 166.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8ebfb3ce-910f-4ceb-a12a-0311aa19c65f")
+		(uuid "82cf2f66-461c-4f05-b51e-5328cd7c2517")
 	)
 	(wire
 		(pts
@@ -992,16 +759,6 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 168.91) (xy 77.47 168.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bb5c1203-636b-4dd7-95a0-8d747dedccef")
-	)
-	(wire
-		(pts
 			(xy 182.88 99.06) (xy 175.26 99.06)
 		)
 		(stroke
@@ -1009,6 +766,16 @@
 			(type default)
 		)
 		(uuid "df282cfb-bce9-4eea-bc53-8449c5968414")
+	)
+	(wire
+		(pts
+			(xy 81.28 156.21) (xy 81.28 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ece5d68e-59bf-42d7-9f02-585558945452")
 	)
 	(wire
 		(pts
@@ -1042,23 +809,13 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 163.83) (xy 77.47 163.83)
+			(xy 73.66 166.37) (xy 83.82 166.37)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ff9ed480-3ec3-41c3-8c6a-d5a1963a5b90")
-	)
-	(label "CAN_PT_H"
-		(at 60.96 166.37 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "033a5e93-6b6d-486f-8a33-c903de94b009")
+		(uuid "f6d46402-d207-494a-b9d0-653e5b77bd90")
 	)
 	(label "CAN_PT_L"
 		(at 34.29 109.22 0)
@@ -1069,66 +826,6 @@
 			(justify left bottom)
 		)
 		(uuid "0d64fc68-1ef1-4aa3-8ecd-7d9a0a55536c")
-	)
-	(label "CAN_M_L"
-		(at 60.96 161.29 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "24de3203-c606-4bbb-8904-a6eb32fa3594")
-	)
-	(label "CAN_PT_GND_ISO"
-		(at 34.29 111.76 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "623baf1b-6692-4a72-9743-a6cae675f4ec")
-	)
-	(label "CAN_PT_L"
-		(at 60.96 168.91 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "6a061ba3-4a8a-46f7-b91f-e7f9078f9479")
-	)
-	(label "CAN_M_H"
-		(at 60.96 158.75 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "71047385-2d06-4326-a75f-ef29f3e2cd6c")
-	)
-	(label "CAN_PT_GND_ISO"
-		(at 60.96 171.45 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "741bceba-3eef-4237-9e3a-425d52b1b0ea")
-	)
-	(label "CAN_M_GND_ISO"
-		(at 60.96 163.83 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "755d1939-213a-40bd-bcf4-0ccb503a3fb1")
 	)
 	(label "CAN_PT_H"
 		(at 34.29 106.68 0)
@@ -1141,6 +838,26 @@
 		(uuid "89dc0839-3600-4f19-ba89-251502bbefc8")
 	)
 	(label "CAN_M_L"
+		(at 83.82 163.83 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "90d3b697-f7bf-4b58-9c0f-6ef73c4edaee")
+	)
+	(label "CAN_PT_L"
+		(at 83.82 168.91 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "99a6c048-acba-4bff-a904-296a77200bcc")
+	)
+	(label "CAN_M_L"
 		(at 36.83 73.66 0)
 		(effects
 			(font
@@ -1150,15 +867,15 @@
 		)
 		(uuid "ad8cba49-ad7d-4bf9-b918-2811840a6ba3")
 	)
-	(label "CAN_M_GND_ISO"
-		(at 36.83 76.2 0)
+	(label "CAN_PT_H"
+		(at 83.82 166.37 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "d9816e8b-8815-495e-ba93-7499d9424372")
+		(uuid "c81ed3e6-0912-4ae1-becc-a91efa5edaba")
 	)
 	(label "CAN_M_H"
 		(at 36.83 71.12 0)
@@ -1170,9 +887,19 @@
 		)
 		(uuid "fbbdb466-2af4-44a5-bd8c-d6814185e72a")
 	)
+	(label "CAN_M_H"
+		(at 83.82 161.29 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ffdccf71-08b5-42f7-9eb2-1ed3110623f1")
+	)
 	(symbol
-		(lib_id "power:+BATT")
-		(at 77.47 149.86 0)
+		(lib_id "Connector_Generic:Conn_01x01")
+		(at 68.58 166.37 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1180,10 +907,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "908e6a5f-62ac-41d2-9fa2-2009c2b642bd")
-		(property "Reference" "#PWR056"
-			(at 77.47 153.67 0)
+		(uuid "1e5b8318-0739-4d7e-a0d0-afe0cf68cc0d")
+		(property "Reference" "J6"
+			(at 69.215 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1193,8 +919,9 @@
 				)
 			)
 		)
-		(property "Value" "+BATT"
-			(at 77.47 144.78 0)
+		(property "Value" "Conn_01x01"
+			(at 70.485 163.195 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1203,8 +930,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 77.47 149.86 0)
+		(property "Footprint" "Connector_Wire:SolderWire-0.25sqmm_1x01_D0.65mm_OD1.7mm_Relief"
+			(at 68.58 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1215,7 +942,397 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 77.47 149.86 0)
+			(at 68.58 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 68.58 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "874dc6a6-cf3a-44db-919e-d28b01610ee9")
+		)
+		(instances
+			(project "logger"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45"
+					(reference "J6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x01")
+		(at 68.58 161.29 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1f1913b5-dd34-4217-80db-5b0aed039d68")
+		(property "Reference" "J4"
+			(at 69.215 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x01"
+			(at 70.485 158.115 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_Wire:SolderWire-0.25sqmm_1x01_D0.65mm_OD1.7mm_Relief"
+			(at 68.58 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 68.58 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 68.58 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d7030bea-f904-41bc-a3d8-2ee6a925fd5c")
+		)
+		(instances
+			(project "logger"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45"
+					(reference "J4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x01")
+		(at 68.58 156.21 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2562135c-8cf5-4c5e-a914-fa6ae62a9329")
+		(property "Reference" "J3"
+			(at 69.215 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x01"
+			(at 70.485 153.035 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_Wire:SolderWire-0.25sqmm_1x01_D0.65mm_OD1.7mm_Relief"
+			(at 68.58 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 68.58 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 68.58 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "543f2eef-3e57-4ef5-890f-daf95b80c7cc")
+		)
+		(instances
+			(project "logger"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45"
+					(reference "J3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x01")
+		(at 68.58 158.75 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "53c4ae4a-ca23-43e9-b5d5-8a22d19780ed")
+		(property "Reference" "J8"
+			(at 69.215 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x01"
+			(at 70.485 155.575 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_Wire:SolderWire-0.25sqmm_1x01_D0.65mm_OD1.7mm_Relief"
+			(at 68.58 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 68.58 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 68.58 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e921333b-2221-45b1-b200-424c72471cb8")
+		)
+		(instances
+			(project "logger"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45"
+					(reference "J8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x01")
+		(at 68.58 168.91 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "638d2dc3-c91f-4f92-8579-284360338864")
+		(property "Reference" "J7"
+			(at 69.215 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x01"
+			(at 70.485 165.735 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_Wire:SolderWire-0.25sqmm_1x01_D0.65mm_OD1.7mm_Relief"
+			(at 68.58 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 68.58 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 68.58 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1648e7f5-8c68-4392-a43a-0dd78e6f9615")
+		)
+		(instances
+			(project "logger"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45"
+					(reference "J7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+BATT")
+		(at 80.01 154.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "908e6a5f-62ac-41d2-9fa2-2009c2b642bd")
+		(property "Reference" "#PWR056"
+			(at 80.01 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+BATT"
+			(at 80.01 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 80.01 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 80.01 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1226,7 +1343,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+BATT\""
-			(at 77.47 149.86 0)
+			(at 80.01 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1243,117 +1360,6 @@
 			(project "logger"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45"
 					(reference "#PWR056")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x08")
-		(at 82.55 161.29 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ad5e28e9-82a5-4cab-9086-9328475e66cd")
-		(property "Reference" "J3"
-			(at 85.09 161.2899 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "MAIN_CONN"
-			(at 85.09 163.8299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 82.55 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 82.55 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x08, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 82.55 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser Part Number" ""
-			(at 82.55 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "5"
-			(uuid "56ed8fcf-2fcf-410e-9867-a9a3a53da05a")
-		)
-		(pin "6"
-			(uuid "5258d491-2c2f-44da-92ff-02eb9838e9f9")
-		)
-		(pin "4"
-			(uuid "7fefad03-a27d-44a3-a532-01057340f7db")
-		)
-		(pin "8"
-			(uuid "6fe9bfbc-77fa-4b1a-9bda-a438b85bf20e")
-		)
-		(pin "7"
-			(uuid "1fc1f3cf-3e5c-428f-8def-fa48433a1695")
-		)
-		(pin "1"
-			(uuid "c46590ce-f626-4290-81f3-4c65597ac699")
-		)
-		(pin "3"
-			(uuid "4cf2cbb8-d6dc-4091-a028-d0125b83dbf0")
-		)
-		(pin "2"
-			(uuid "413ba7c3-cd1c-4780-8a40-419eaf1acc8c")
-		)
-		(instances
-			(project "logger"
-				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45"
-					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -1437,8 +1443,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 72.39 151.13 0)
+		(lib_id "Connector_Generic:Conn_01x01")
+		(at 68.58 163.83 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1446,10 +1452,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e82f7829-fcfb-4e0f-97d4-20375333c5ad")
-		(property "Reference" "#PWR057"
-			(at 72.39 157.48 0)
+		(uuid "d3174c41-a723-45dd-8983-eb6e2e793c7f")
+		(property "Reference" "J5"
+			(at 69.215 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1459,8 +1464,9 @@
 				)
 			)
 		)
-		(property "Value" "GND"
-			(at 72.39 156.21 0)
+		(property "Value" "Conn_01x01"
+			(at 70.485 160.655 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1469,8 +1475,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 72.39 151.13 0)
+		(property "Footprint" "Connector_Wire:SolderWire-0.25sqmm_1x01_D0.65mm_OD1.7mm_Relief"
+			(at 68.58 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1481,7 +1487,84 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 72.39 151.13 0)
+			(at 68.58 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 68.58 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bd4dc98c-f23d-42fa-9839-d5c42fcaaec9")
+		)
+		(instances
+			(project "logger"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45"
+					(reference "J5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 85.09 156.21 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e82f7829-fcfb-4e0f-97d4-20375333c5ad")
+		(property "Reference" "#PWR057"
+			(at 85.09 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 90.17 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 85.09 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 85.09 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1492,7 +1575,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 72.39 151.13 0)
+			(at 85.09 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1676,16 +1759,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-		(pin "GND_CAN_ISO" output
-			(at 53.34 76.2 180)
-			(uuid "4b7fb7d9-aea4-4a58-9249-4f5cf4a61cb4")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 		(instances
@@ -1918,16 +1991,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-		(pin "GND_CAN_ISO" output
-			(at 53.34 111.76 180)
-			(uuid "196453c9-a0fa-4ce1-a54c-1ee8b25d9701")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 		(instances

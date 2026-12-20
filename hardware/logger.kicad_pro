@@ -570,7 +570,7 @@
       "method": 0,
       "sort_order": 0
     },
-    "bom_export_filename": "..\\fab\\v1.1\\bom_v1.1.csv",
+    "bom_export_filename": "bom\\logger.csv",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
       "field_delimiter": ",",
@@ -831,7 +831,7 @@
         "uuid": "b652b05a-4e3d-4ad1-b032-18886abe7d45"
       }
     ],
-    "used_designators": "",
+    "used_designators": "J3,J6-7",
     "variants": []
   },
   "sheets": [
