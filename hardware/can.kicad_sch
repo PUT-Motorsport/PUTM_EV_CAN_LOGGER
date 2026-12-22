@@ -2447,9 +2447,9 @@
 		)
 		(uuid "92d0acdb-8794-40e0-8dbb-d2464913412b")
 	)
-	(text "1* Slope control for 5Mbps"
+	(text "1* RS = OR: high speed mode (ADM3057E p.15, 23)"
 		(exclude_from_sim no)
-		(at 77.47 125.73 0)
+		(at 68.58 124.46 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8888,7 +8888,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "0R"
 			(at 135.89 123.19 90)
 			(show_name no)
 			(do_not_autoplace no)

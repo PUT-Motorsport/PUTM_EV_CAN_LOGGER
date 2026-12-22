@@ -831,7 +831,7 @@
         "uuid": "b652b05a-4e3d-4ad1-b032-18886abe7d45"
       }
     ],
-    "used_designators": "J3,J6-7",
+    "used_designators": "#FLG14,J3,J6-7,FB9,#PWR29,#PWR58,C60-61",
     "variants": []
   },
   "sheets": [
