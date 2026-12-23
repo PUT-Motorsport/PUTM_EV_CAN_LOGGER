@@ -8801,6 +8801,7 @@
 		)
 		(pin "49"
 			(uuid "b02a0f6d-c154-4202-9f13-a3096ee9e60e")
+			(alternate "DEBUG_JTCK-SWCLK")
 		)
 		(pin "57"
 			(uuid "6809b903-02b2-4a30-88a8-be9686930ff5")
@@ -8815,9 +8816,11 @@
 		)
 		(pin "39"
 			(uuid "43e8959b-2b59-4f81-b985-bde8113c7332")
+			(alternate "SDMMC1_D0")
 		)
 		(pin "40"
 			(uuid "03b4ea67-d388-4c47-9f2a-2d6ee83eb235")
+			(alternate "SDMMC1_D1")
 		)
 		(pin "45"
 			(uuid "3459a2cb-9634-4d8b-afaf-cb27e8a94400")
@@ -8839,15 +8842,19 @@
 		)
 		(pin "51"
 			(uuid "c806cfea-943b-4559-b77f-24428613afe4")
+			(alternate "SDMMC1_D2")
 		)
 		(pin "53"
 			(uuid "13c521b3-5867-4099-b863-58abac8c4395")
+			(alternate "SDMMC1_CK")
 		)
 		(pin "54"
 			(uuid "0472e586-2258-476c-8226-5a60695f157e")
+			(alternate "SDMMC1_CMD")
 		)
 		(pin "55"
 			(uuid "69498db4-6018-4169-8c0b-a87a23036565")
+			(alternate "DEBUG_JTDO-SWO")
 		)
 		(pin "44"
 			(uuid "2e762744-8490-4afe-8d0c-fcabe1826109")
@@ -8857,15 +8864,18 @@
 		)
 		(pin "42"
 			(uuid "551ea851-1ea0-421a-a2ac-25da9c34a5b5")
+			(alternate "USART1_TX")
 		)
 		(pin "43"
 			(uuid "458c26e8-00e8-44b1-a639-0071365c82c5")
+			(alternate "USART1_RX")
 		)
 		(pin "36"
 			(uuid "2ae2a80d-8230-4f98-9431-6a7f3686f97f")
 		)
 		(pin "46"
 			(uuid "af1cff24-119f-4bf5-a50e-e507d918e642")
+			(alternate "DEBUG_JTMS-SWDIO")
 		)
 		(pin "56"
 			(uuid "d25dede0-d233-4348-8f38-22f0a22be3ab")
@@ -8875,6 +8885,7 @@
 		)
 		(pin "52"
 			(uuid "4ef903b6-3832-420a-a7f0-9e75f94f2eec")
+			(alternate "SDMMC1_D3")
 		)
 		(pin "58"
 			(uuid "8982e588-ba19-4134-ba73-c956280644c0")
@@ -8893,6 +8904,7 @@
 		)
 		(pin "14"
 			(uuid "fd95b2a9-a358-493b-a0c2-d3b2acaf3da5")
+			(alternate "ADC1_INP0")
 		)
 		(pin "17"
 			(uuid "b5837717-f9ea-4ce7-b309-2f7eb4f79920")
@@ -8908,6 +8920,7 @@
 		)
 		(pin "5"
 			(uuid "27af9f32-1bce-4372-bd61-bf58f6cf5970")
+			(alternate "RCC_OSC_IN")
 		)
 		(pin "9"
 			(uuid "b28964ff-469a-4ce7-9739-4caf3e32efec")
@@ -8917,6 +8930,7 @@
 		)
 		(pin "4"
 			(uuid "7d8ec13f-3af9-4556-908e-d1e02c2490af")
+			(alternate "RCC_OSC32_OUT")
 		)
 		(pin "7"
 			(uuid "dc27c28d-e701-45da-adc4-a94a03bad4d0")
@@ -8929,6 +8943,7 @@
 		)
 		(pin "3"
 			(uuid "358aba10-bf2e-4421-903b-be1051f99227")
+			(alternate "RCC_OSC32_IN")
 		)
 		(pin "6"
 			(uuid "636aeba8-7d14-4874-b106-4c821093d8be")
