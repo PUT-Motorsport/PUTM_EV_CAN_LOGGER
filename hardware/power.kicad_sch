@@ -5427,7 +5427,7 @@
 				)
 			)
 		)
-		(property "Value" "AP2112K-3.3"
+		(property "Value" "TLV74333PDBVR"
 			(at 74.93 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5448,7 +5448,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/AP2112.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tlv743p.pdf"
 			(at 74.93 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -5459,7 +5459,18 @@
 				)
 			)
 		)
-		(property "Description" "600mA low dropout linear regulator, with enable pin, 3.8V-6V input voltage range, 3.3V fixed positive output, SOT-23-5"
+		(property "Description" "300mA, LDO, 3.3V, SOT-23-5"
+			(at 74.93 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "595-TLV74333PDBVR"
 			(at 74.93 120.65 0)
 			(hide yes)
 			(show_name no)
