@@ -3618,6 +3618,16 @@
 		)
 		(uuid "5bf53a8a-d1b2-44ce-96d7-591043c90a25")
 	)
+	(text "R30 2512: 0.21 A, ~1 W at start\nFull hold-up approx. 45 s after power-on"
+		(exclude_from_sim no)
+		(at 96.52 185.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "5ffeddf9-64dd-4f03-baa3-22a0d0ec4a6f")
+	)
 	(text "HOLD-UP\n"
 		(exclude_from_sim no)
 		(at 35.56 147.32 0)
@@ -3639,9 +3649,9 @@
 		)
 		(uuid "787089b8-9bf2-41d2-946d-c4499c6cbcc3")
 	)
-	(text "HOLD-UP (after LV loss)\nC59 value: TBD from power budget \n(needs 5.5 V, ESR < 1 Ohm)\nR30 2512: 0.21 A, ~1 W at start"
+	(text "C59: 0.5F / 5.5V, DC ESR 0.8 Ohm \nhold up(after LV loss):\n1.2 s at 250 mA (worst case)\n3.7 s at 100 mA\n"
 		(exclude_from_sim no)
-		(at 91.44 157.48 0)
+		(at 91.44 160.02 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8976,7 +8986,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.22F/5V5"
+		(property "Value" "0.5F/5V5"
 			(at 73.66 178.1809 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8987,7 +8997,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "logger:CDE_DGH504Q5R5"
 			(at 70.8152 181.61 0)
 			(hide yes)
 			(show_name no)
@@ -8998,7 +9008,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.mouser.pl/datasheet/3/208/1/DGH.pdf"
 			(at 69.85 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -9010,6 +9020,17 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
+			(at 69.85 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "598-DGH504Q5R5"
 			(at 69.85 177.8 0)
 			(hide yes)
 			(show_name no)
