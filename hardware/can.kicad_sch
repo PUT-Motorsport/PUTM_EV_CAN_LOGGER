@@ -2447,7 +2447,7 @@
 		)
 		(uuid "92d0acdb-8794-40e0-8dbb-d2464913412b")
 	)
-	(text "1* RS = OR: high speed mode (ADM3057E p.15, 23)"
+	(text "1* RS = 0R: high speed mode (ADM3057E p.15, 23)"
 		(exclude_from_sim no)
 		(at 68.58 124.46 0)
 		(effects

@@ -7085,7 +7085,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "6V/1A"
+		(property "Value" "6V/1A5"
 			(at 246.38 45.7199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7108,7 +7108,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "https://www.littelfuse.com/assetdocs/littelfuse-ptc-picosmdc-datasheet?assetguid=75cc9398-26da-415c-9144-183900e29204"
+		(property "Datasheet" "https://www.littelfuse.com/assetdocs/resettable-ptcs-0805l-datasheet?assetguid=3B1FA5DC-24AA-4363-B543-EDB057C2FFFA"
 			(at 243.84 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -7130,7 +7130,7 @@
 				)
 			)
 		)
-		(property "Mouser Price/Stock" "https://www.mouser.pl/ProductDetail/Littelfuse/PICOSMDC050S-2?qs=n8sQ3Nk5nkYQnaUyh%252BMvcA%3D%3D"
+		(property "Mouser Price/Stock" "https://www.mouser.pl/pl/ProductDetail/Littelfuse/0805L075WR?qs=gOdenYySUw5wkBcmg2CY4A%3D%3D"
 			(at 243.84 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -7191,7 +7191,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "650-PICOSMDC050S-2"
+		(property "Mouser Part Number" "576-0805L075WR"
 			(at 243.84 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -10382,7 +10382,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/20043/crcwhpe3.pdf"
+		(property "Datasheet" "https://www.mouser.pl/datasheet/3/508/1/PYu-SR_20105_RoHS_L_12.pdf"
 			(at 62.23 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -10404,28 +10404,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" "--"
-			(at 62.23 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer_Part_Number" "RT0603DRE07100KL"
-			(at 62.23 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "In Order" ""
 			(at 62.23 161.29 0)
 			(hide yes)
@@ -10437,7 +10415,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" ""
+		(property "Mouser Part Number" "603-SR2512FK-0722RL"
 			(at 62.23 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -10448,7 +10426,7 @@
 				)
 			)
 		)
-		(property "Mouser Price/Stock" "https://www.mouser.pl/ProductDetail/Vishay/CRCW0603100KFKEAHP?qs=niDbCuOAQ0Uxys8g4tQWNQ%3D%3D"
+		(property "Mouser Price/Stock" "https://www.mouser.pl/pl/ProductDetail/YAGEO/SR2512FK-0722RL?qs=1X5yxNMcnLz6TFHa4BBEZA%3D%3D"
 			(at 62.23 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -10459,68 +10437,7 @@
 				)
 			)
 		)
-		(property "Author" ""
-			(at 62.23 161.29 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "License" ""
-			(at 62.23 161.29 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" ""
-			(at 62.23 161.29 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" ""
-			(at 62.23 161.29 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 62.23 161.29 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Url" ""
-			(at 62.23 161.29 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Done?" ""
+		(property "Manufacturer_Part_Number" "SR2512FK-0722RL"
 			(at 62.23 161.29 90)
 			(hide yes)
 			(show_name no)
