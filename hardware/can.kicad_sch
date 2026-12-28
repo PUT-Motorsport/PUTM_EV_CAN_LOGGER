@@ -6972,7 +6972,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "81-GRM21BR61A476ME5L"
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 167.64 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -6983,7 +6983,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Mouser Part Number" "81-GRM21BR61A476ME5L"
 			(at 167.64 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -7150,7 +7150,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "81-GRM21BR61A476ME5L"
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 199.39 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -7161,7 +7161,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Mouser Part Number" "81-GRM21BR61A476ME5L"
 			(at 199.39 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -7552,7 +7552,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "623-2508052027Y1"
+		(property "Description" "Ferrite bead, small symbol"
 			(at 184.15 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -7563,7 +7563,7 @@
 				)
 			)
 		)
-		(property "Description" "Ferrite bead, small symbol"
+		(property "Mouser Part Number" "623-2508052027Y1"
 			(at 184.15 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -7648,7 +7648,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "81-GRM21BR61A476ME5L"
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 114.3 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -7659,7 +7659,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Mouser Part Number" "81-GRM21BR61A476ME5L"
 			(at 114.3 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -7744,7 +7744,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "81-GRM21BR61A476ME5L"
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 130.81 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -7755,7 +7755,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Mouser Part Number" "81-GRM21BR61A476ME5L"
 			(at 130.81 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -8083,7 +8083,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "623-2508052027Y1"
+		(property "Description" "Ferrite bead, small symbol"
 			(at 180.34 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -8094,7 +8094,7 @@
 				)
 			)
 		)
-		(property "Description" "Ferrite bead, small symbol"
+		(property "Mouser Part Number" "623-2508052027Y1"
 			(at 180.34 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -8178,7 +8178,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "581-08051A500FAT2A"
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 82.55 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -8189,7 +8189,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Mouser Part Number" "581-08051A500FAT2A"
 			(at 82.55 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -8542,7 +8542,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "623-2508052027Y1"
+		(property "Description" "Ferrite bead, small symbol"
 			(at 123.19 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -8553,7 +8553,7 @@
 				)
 			)
 		)
-		(property "Description" "Ferrite bead, small symbol"
+		(property "Mouser Part Number" "623-2508052027Y1"
 			(at 123.19 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -8838,7 +8838,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "581-08051A500FAT2A"
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 82.55 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -8849,7 +8849,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Mouser Part Number" "581-08051A500FAT2A"
 			(at 82.55 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -9030,7 +9030,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "71-CRCW0603-0-E3"
+		(property "Description" "Resistor, small symbol"
 			(at 133.35 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -9041,7 +9041,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Mouser Part Number" "71-CRCW0603-0-E3"
 			(at 133.35 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -9231,7 +9231,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "81-GCJ188R71H103KA1D"
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 199.39 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -9242,7 +9242,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Mouser Part Number" "81-GCJ188R71H103KA1D"
 			(at 199.39 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -9408,7 +9408,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "71-CRCW0603-120-E3"
+		(property "Description" "Resistor, small symbol"
 			(at 99.06 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -9419,7 +9419,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Mouser Part Number" "71-CRCW0603-120-E3"
 			(at 99.06 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -9584,7 +9584,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "623-2508052027Y1"
+		(property "Description" "Ferrite bead, small symbol"
 			(at 123.19 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -9595,7 +9595,7 @@
 				)
 			)
 		)
-		(property "Description" "Ferrite bead, small symbol"
+		(property "Mouser Part Number" "623-2508052027Y1"
 			(at 123.19 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -9678,7 +9678,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "81-GCJ188R71H103KA1D"
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 107.95 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -9689,7 +9689,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Mouser Part Number" "81-GCJ188R71H103KA1D"
 			(at 107.95 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -9880,7 +9880,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "81-GRM21BR61A476ME5L"
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 167.64 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -9891,7 +9891,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Mouser Part Number" "81-GRM21BR61A476ME5L"
 			(at 167.64 60.96 0)
 			(hide yes)
 			(show_name no)

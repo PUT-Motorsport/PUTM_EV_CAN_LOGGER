@@ -7760,8 +7760,8 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "710-150060VS75000"
-			(at 107.95 133.35 90)
+		(property "Description" "Light emitting diode, small symbol"
+			(at 107.95 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7771,8 +7771,8 @@
 				)
 			)
 		)
-		(property "Description" "Light emitting diode, small symbol"
-			(at 107.95 133.35 0)
+		(property "Mouser Part Number" "710-150060VS75000"
+			(at 107.95 133.35 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14011,8 +14011,8 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "710-150060VS75000"
-			(at 254 64.77 90)
+		(property "Description" "Light emitting diode, small symbol"
+			(at 254 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14022,8 +14022,8 @@
 				)
 			)
 		)
-		(property "Description" "Light emitting diode, small symbol"
-			(at 254 64.77 0)
+		(property "Mouser Part Number" "710-150060VS75000"
+			(at 254 64.77 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
