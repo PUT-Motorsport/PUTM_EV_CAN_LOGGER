@@ -2564,7 +2564,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "963-MAJCU168BB7104KT"
+		(property "Mouser Part Number" "81-GCJ188R71H104KA2D"
 			(at 154.94 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -2668,7 +2668,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" ""
+		(property "Mouser Part Number" "71-CRCW0603100KFKEAH"
 			(at 106.68 152.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2737,6 +2737,17 @@
 			)
 		)
 		(property "Datasheet" "https://media.digikey.com/PDF/Data%20Sheets/Hirose%20PDFs/DM3D-SF.pdf"
+			(at 205.74 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "798-DM3D-SF"
 			(at 205.74 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -3078,7 +3089,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.vishay.com/docs/20043/crcwhpe3.pdf"
 			(at 120.65 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -3100,7 +3111,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" ""
+		(property "Mouser Part Number" "71-CRCW060310K0FKEAH"
 			(at 120.65 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3192,7 +3203,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" ""
+		(property "Mouser Part Number" "81-GRM21BR61H106KE3L"
 			(at 144.78 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -3274,7 +3285,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.vishay.com/docs/20043/crcwhpe3.pdf"
 			(at 149.86 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -3296,7 +3307,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" ""
+		(property "Mouser Part Number" "71-CRCW060310K0FKEAH"
 			(at 149.86 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3366,7 +3377,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.vishay.com/docs/20043/crcwhpe3.pdf"
 			(at 91.44 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -3388,7 +3399,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" ""
+		(property "Mouser Part Number" "71-CRCW060310K0FKEAH"
 			(at 91.44 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3458,7 +3469,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.vishay.com/docs/20043/crcwhpe3.pdf"
 			(at 78.74 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -3480,7 +3491,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" ""
+		(property "Mouser Part Number" "71-CRCW060310K0FKEAH"
 			(at 78.74 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3605,7 +3616,7 @@
 				)
 			)
 		)
-		(property "Value" "AO3401A"
+		(property "Value" "SI2371EDS"
 			(at 92.71 142.24 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3628,7 +3639,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "http://www.aosmd.com/pdfs/datasheet/AO3401A.pdf"
+		(property "Datasheet" "https://www.vishay.com/docs/63924/si2371eds.pdf"
 			(at 96.52 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -3640,7 +3651,19 @@
 				(justify left)
 			)
 		)
-		(property "Description" "-4.0A Id, -30V Vds, P-Channel MOSFET, SOT-23"
+		(property "Mouser Part Number" "78-SI2371EDS-T1-GE3"
+			(at 96.52 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "-30V Vds, P-Channel MOSFET, SOT-23"
 			(at 92.71 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -3791,7 +3814,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.vishay.com/docs/20043/crcwhpe3.pdf"
 			(at 105.41 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -3813,7 +3836,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" ""
+		(property "Mouser Part Number" "71-CRCW060310K0FKEAH"
 			(at 105.41 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3883,7 +3906,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.vishay.com/docs/20043/crcwhpe3.pdf"
 			(at 92.71 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -3905,7 +3928,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" ""
+		(property "Mouser Part Number" "71-CRCW060310K0FKEAH"
 			(at 92.71 166.37 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3975,6 +3998,17 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 114.3 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "81-GCJ188R71H104KA2D"
 			(at 114.3 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -4135,7 +4169,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.vishay.com/docs/20043/crcwhpe3.pdf"
 			(at 63.5 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -4157,7 +4191,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" ""
+		(property "Mouser Part Number" "71-CRCW060310K0FKEAH"
 			(at 63.5 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)

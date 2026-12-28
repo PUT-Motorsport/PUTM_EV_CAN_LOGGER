@@ -6972,6 +6972,17 @@
 				)
 			)
 		)
+		(property "Mouser Part Number" "81-GRM21BR61A476ME5L"
+			(at 167.64 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 167.64 77.47 0)
 			(hide yes)
@@ -7129,6 +7140,17 @@
 			)
 		)
 		(property "Datasheet" "https://www.mouser.pl/ProductDetail/Murata-Electronics/GRM21BR61A476ME15L?qs=hNud%2FORuBR2%2FEB7WUpdltg%3D%3D"
+			(at 199.39 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "81-GRM21BR61A476ME5L"
 			(at 199.39 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -7530,6 +7552,17 @@
 				)
 			)
 		)
+		(property "Mouser Part Number" "623-2508052027Y1"
+			(at 184.15 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "Ferrite bead, small symbol"
 			(at 184.15 66.04 0)
 			(hide yes)
@@ -7615,6 +7648,17 @@
 				)
 			)
 		)
+		(property "Mouser Part Number" "81-GRM21BR61A476ME5L"
+			(at 114.3 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 114.3 118.11 0)
 			(hide yes)
@@ -7690,6 +7734,17 @@
 			)
 		)
 		(property "Datasheet" "https://www.mouser.pl/ProductDetail/Murata-Electronics/GRM21BR61A476ME15L?qs=hNud%2FORuBR2%2FEB7WUpdltg%3D%3D"
+			(at 130.81 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "81-GRM21BR61A476ME5L"
 			(at 130.81 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -8028,6 +8083,17 @@
 				)
 			)
 		)
+		(property "Mouser Part Number" "623-2508052027Y1"
+			(at 180.34 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "Ferrite bead, small symbol"
 			(at 180.34 64.77 0)
 			(hide yes)
@@ -8080,7 +8146,7 @@
 				)
 			)
 		)
-		(property "Value" "50p X7R"
+		(property "Value" "50p/C0G"
 			(at 76.2 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8101,7 +8167,18 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.pl/ProductDetail/KYOCERA-AVX/08051A500GAT2A?qs=Opzbdpd8BSZ0Jytbn27Phg%3D%3D"
+		(property "Datasheet" "https://www.mouser.pl/ProductDetail/KYOCERA-AVX/08051A500FAT2A?qs=Opzbdpd8BSbDB28oNnFjWQ%3D%3D"
+			(at 82.55 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "581-08051A500FAT2A"
 			(at 82.55 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -8208,7 +8285,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "81-GCJ188R71H104MA2D"
+		(property "Mouser Part Number" "81-GCJ188R71H104KA2D"
 			(at 100.33 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -8465,6 +8542,17 @@
 				)
 			)
 		)
+		(property "Mouser Part Number" "623-2508052027Y1"
+			(at 123.19 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "Ferrite bead, small symbol"
 			(at 123.19 115.57 0)
 			(hide yes)
@@ -8561,7 +8649,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "81-GCJ188R71H104MA2D"
+		(property "Mouser Part Number" "81-GCJ188R71H104KA2D"
 			(at 167.64 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -8644,7 +8732,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.vishay.com/docs/20043/crcwhpe3.pdf"
 			(at 177.8 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -8656,6 +8744,17 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
+			(at 177.8 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "71-CRCW060310K0FKEAH"
 			(at 177.8 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -8707,7 +8806,7 @@
 				)
 			)
 		)
-		(property "Value" "50p X7R"
+		(property "Value" "50p/C0G"
 			(at 75.565 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8728,7 +8827,18 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.pl/ProductDetail/KYOCERA-AVX/08051A500GAT2A?qs=Opzbdpd8BSZ0Jytbn27Phg%3D%3D"
+		(property "Datasheet" "https://www.mouser.pl/ProductDetail/KYOCERA-AVX/08051A500FAT2A?qs=Opzbdpd8BSbDB28oNnFjWQ%3D%3D"
+			(at 82.55 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "581-08051A500FAT2A"
 			(at 82.55 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -8920,6 +9030,17 @@
 				)
 			)
 		)
+		(property "Mouser Part Number" "71-CRCW0603-0-E3"
+			(at 133.35 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "Resistor, small symbol"
 			(at 133.35 125.73 0)
 			(hide yes)
@@ -9016,7 +9137,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "81-GCJ188R71H104MA2D"
+		(property "Mouser Part Number" "81-GCJ188R71H104KA2D"
 			(at 199.39 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -9100,6 +9221,17 @@
 			)
 		)
 		(property "Datasheet" "https://www.mouser.pl/ProductDetail/Vishay-Vitramon/VJ0603D1R0BXPAJ?qs=f%252BL2SN1Gfcun1bEHWO%2FG%252Bw%3D%3D"
+			(at 199.39 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "81-GCJ188R71H103KA1D"
 			(at 199.39 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -9276,6 +9408,17 @@
 				)
 			)
 		)
+		(property "Mouser Part Number" "71-CRCW0603-120-E3"
+			(at 99.06 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "Resistor, small symbol"
 			(at 99.06 97.79 0)
 			(hide yes)
@@ -9441,6 +9584,17 @@
 				)
 			)
 		)
+		(property "Mouser Part Number" "623-2508052027Y1"
+			(at 123.19 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "Ferrite bead, small symbol"
 			(at 123.19 120.65 0)
 			(hide yes)
@@ -9514,6 +9668,17 @@
 			)
 		)
 		(property "Datasheet" "https://www.mouser.pl/ProductDetail/Vishay-Vitramon/VJ0603D1R0BXPAJ?qs=f%252BL2SN1Gfcun1bEHWO%2FG%252Bw%3D%3D"
+			(at 107.95 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "81-GCJ188R71H103KA1D"
 			(at 107.95 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -9620,7 +9785,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" ""
+		(property "Mouser Part Number" "81-GRM188R71H224MA4D"
 			(at 140.97 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -9705,6 +9870,17 @@
 			)
 		)
 		(property "Datasheet" "https://www.mouser.pl/ProductDetail/Murata-Electronics/GRM21BR61A476ME15L?qs=hNud%2FORuBR2%2FEB7WUpdltg%3D%3D"
+			(at 167.64 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "81-GRM21BR61A476ME5L"
 			(at 167.64 60.96 0)
 			(hide yes)
 			(show_name no)

@@ -5791,7 +5791,7 @@
 				)
 			)
 		)
-		(property "Value" "SKL32"
+		(property "Value" "SKL34"
 			(at 42.2275 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5824,6 +5824,17 @@
 			)
 		)
 		(property "Description" "Schottky diode"
+			(at 41.91 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "637-SKL34"
 			(at 41.91 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -7749,6 +7760,17 @@
 				)
 			)
 		)
+		(property "Mouser Part Number" "710-150060VS75000"
+			(at 107.95 133.35 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "Light emitting diode, small symbol"
 			(at 107.95 133.35 0)
 			(hide yes)
@@ -8207,7 +8229,7 @@
 				)
 			)
 		)
-		(property "Done?" "y"
+		(property "Done?" ""
 			(at 72.39 57.15 90)
 			(hide yes)
 			(show_name no)
@@ -8361,7 +8383,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "71-CRCW0603-1.0K-E3 "
+		(property "Mouser Part Number" "71-CRCW0603-1.0K-E3"
 			(at 107.95 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -9481,7 +9503,7 @@
 				)
 			)
 		)
-		(property "Value" "SKL32"
+		(property "Value" "SKL34"
 			(at 61.9125 168.91 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9514,6 +9536,17 @@
 			)
 		)
 		(property "Description" "Schottky diode"
+			(at 62.23 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "637-SKL34"
 			(at 62.23 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -10071,7 +10104,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "750-TV02W260-G"
+		(property "Mouser Part Number" "78-SMF30A-E3-08"
 			(at 41.91 63.5 90)
 			(hide yes)
 			(show_name no)
@@ -10229,7 +10262,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "71-CRCW0603100KFKEAH "
+		(property "Mouser Part Number" "71-CRCW0603100KFKEAH"
 			(at 215.9 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -11291,7 +11324,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "71-CRCW0603100KFKEAH "
+		(property "Mouser Part Number" "71-CRCW0603100KFKEAH"
 			(at 64.77 68.58 90)
 			(hide yes)
 			(show_name no)
@@ -12616,7 +12649,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" ""
+		(property "Mouser Part Number" "71-CRCW060310K0FKEAH"
 			(at 168.91 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -13205,7 +13238,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "71-CRCW0603-1.0K-E3 "
+		(property "Mouser Part Number" "71-CRCW0603-1.0K-E3"
 			(at 254 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -13560,7 +13593,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "71-CRCW0603100KFKEAH "
+		(property "Mouser Part Number" "71-CRCW0603100KFKEAH"
 			(at 168.91 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -13968,6 +14001,17 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 254 64.77 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "710-150060VS75000"
 			(at 254 64.77 90)
 			(hide yes)
 			(show_name no)
