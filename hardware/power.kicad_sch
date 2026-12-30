@@ -1806,7 +1806,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Diode:SMF30A"
+		(symbol "Diode:SMF26A"
 			(pin_numbers
 				(hide yes)
 			)
@@ -1829,7 +1829,7 @@
 					)
 				)
 			)
-			(property "Value" "SMF30A"
+			(property "Value" "SMF26A"
 				(at 0 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1861,7 +1861,7 @@
 					)
 				)
 			)
-			(property "Description" "200W unidirectional Transil Transient Voltage Suppressor, 30Vrwm, SMF"
+			(property "Description" "200W unidirectional Transil Transient Voltage Suppressor, 26Vrwm, SMF"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1894,7 +1894,7 @@
 					)
 				)
 			)
-			(symbol "SMF30A_0_1"
+			(symbol "SMF26A_0_1"
 				(polyline
 					(pts
 						(xy -0.762 1.27) (xy -1.27 1.27) (xy -1.27 -1.27)
@@ -1920,7 +1920,7 @@
 					)
 				)
 			)
-			(symbol "SMF30A_1_1"
+			(symbol "SMF26A_1_1"
 				(pin passive line
 					(at -3.81 0 0)
 					(length 2.54)
@@ -10038,132 +10038,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:SMF30A")
-		(at 41.91 63.5 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6ea54f77-0c38-4246-bbab-1fe930a9a46f")
-		(property "Reference" "D1"
-			(at 45.085 62.2299 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "30V/200W"
-			(at 45.085 64.7699 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SMF"
-			(at 36.83 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/doc?85881"
-			(at 41.91 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "200W unidirectional Transil Transient Voltage Suppressor, 30Vrwm, SMF"
-			(at 41.91 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser Part Number" "78-SMF30A-E3-08"
-			(at 41.91 63.5 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser Price/Stock" "https://www.mouser.pl/ProductDetail/Littelfuse/SMF30A?qs=IP%252BaFeBnnaolOK196CNSHg%3D%3D"
-			(at 41.91 63.5 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Url" ""
-			(at 41.91 63.5 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Done?" "y"
-			(at 41.91 63.5 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5ca68584-fdf7-452f-938f-9fc7f2464edd")
-		)
-		(pin "2"
-			(uuid "b3e16bc1-1dd1-4f70-8910-f300271808aa")
-		)
-		(instances
-			(project "logger"
-				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/fc205f90-f4b2-49fb-b424-fc0511fa57de"
-					(reference "D1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R_Small")
 		(at 215.9 52.07 90)
 		(unit 1)
@@ -11739,7 +11613,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tps54202.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps54202h.pdf?ts=1798588720460"
 			(at 180.34 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -11827,6 +11701,99 @@
 			(project "logger"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/fc205f90-f4b2-49fb-b424-fc0511fa57de"
 					(reference "U2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:SMF26A")
+		(at 41.91 63.5 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bff8cafc-b207-4520-9fb5-ac479bf42245")
+		(property "Reference" "D1"
+			(at 44.45 62.2299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "26V/200W"
+			(at 44.45 64.7699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SMF"
+			(at 36.83 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.littelfuse.com/assetdocs/tvs-diodes-smf-datasheet?assetguid=7EB8A5B6-BDD0-4561-8F19-0C3CC6F9B2AF"
+			(at 41.91 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "200W unidirectional Transil Transient Voltage Suppressor, 26Vrwm, SMF"
+			(at 41.91 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "576-SMF26A"
+			(at 41.91 63.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "dde22f9b-013a-4d8a-9197-8477cddd90e2")
+		)
+		(pin "1"
+			(uuid "a0a81c35-dc77-45c5-a778-729cdde86086")
+		)
+		(instances
+			(project "logger"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/fc205f90-f4b2-49fb-b424-fc0511fa57de"
+					(reference "D1")
 					(unit 1)
 				)
 			)
